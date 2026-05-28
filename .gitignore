@@ -1,0 +1,19 @@
+# 本地采集数据和运行产物不要进入公开仓库
+captures/
+traces/
+collector.*.log
+
+# 依赖和临时文件
+node_modules/
+.playwright-mcp/
+.cache/
+tmp/
+*.tmp
+
+# 本地环境配置
+.env
+.env.*
+
+# 系统文件
+Thumbs.db
+Desktop.ini

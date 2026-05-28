@@ -1,0 +1,13 @@
+{
+  "name": "web-element-change-crawler",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Manual browser element and DOM mutation recorder.",
+  "scripts": {
+    "start": "node scripts/collector-server.js",
+    "check": "node --check scripts/collector-server.js && node --check extension/background.js && node --check extension/content.js && node --check extension/popup.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

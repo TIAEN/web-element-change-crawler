@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>网页元素追踪器</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <h1>网页元素追踪器</h1>
+    <div id="status" class="status">读取状态...</div>
+    <div class="actions">
+      <button id="start">启动</button>
+      <button id="stop" class="secondary">停止</button>
+      <button id="capture" class="secondary">抓取当前页</button>
+      <button id="dashboard" class="secondary">打开面板</button>
+    </div>
+    <div class="meta">
+      <div>Session</div>
+      <code id="session">-</code>
+    </div>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
